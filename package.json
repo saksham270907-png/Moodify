@@ -1,0 +1,29 @@
+{
+  "name": "moodify-react",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^7.1.4"
+  },
+  "description": "1. Login form: trims input, checks email format and requires at least 6 password characters.    Note: this remains a demo login. It does not verify credentials against a backend. 2. Song actions: each song has a visible play/search button that opens a YouTube search for the track. 3. Selected-track panel: shows the selected song and offers an \"Open on YouTube\" link.    Note: this is not an embedded audio player; actual in-page playback requires licensed audio files or a music service/API. 4. Existing mood/language song lists are preserved and the selected language is highlighted. 5. Added hover/focus states, selected-song styling, log-out button, and smoother interactions. 6. Added mobile/responsive adjustments and reduced-motion accessibility handling.",
+  "main": "vite.config.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
